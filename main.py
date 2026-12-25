@@ -1,0 +1,19 @@
+import os
+
+# The router is not sorry. Twelve open tabs started screaming at
+# once, and somebody had to be dropped so the rest could pretend
+# the house had bandwidth.
+LINE = "I dropped your call because twelve open tabs started screaming."
+
+# Normalise whitespace so a future edit cannot sneak a double
+# space or a line break into the submitted line.
+LINE = " ".join(LINE.split())
+
+# The brief caps the excuse at 160 characters; fail loudly here
+# rather than ship a line the gate would refuse.
+assert LINE, "entry must not be empty"
+assert len(LINE) <= 160, len(LINE)
+
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(LINE.rstrip() + "\n")
