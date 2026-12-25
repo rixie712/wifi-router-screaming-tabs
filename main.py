@@ -3,7 +3,7 @@ import os
 # The router is not sorry. Twelve open tabs started screaming at
 # once, and somebody had to be dropped so the rest could pretend
 # the house had bandwidth.
-LINE = "I dropped your call because twelve open tabs started screaming."
+LINE = "Sorry, your call was dropped when twelve screaming tabs outvoted you and elected the router president."
 
 # Normalise whitespace so a future edit cannot sneak a double
 # space or a line break into the submitted line.
